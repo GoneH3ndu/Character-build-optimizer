@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" style="font-family: Arial, sans-serif; background: #ffffff;">
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#111827">Solution Quality vs. Optimal (Mean over 10 Instances per Size)</text>
+<text x="478" y="522" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">Total Pool Size n (Items + Skills)</text>
+<text x="26" y="265" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827" transform="rotate(-90 26 265)">Combat Power Achieved (% of Optimal)</text>
+<line x1="95" y1="455.0" x2="860" y2="455.0" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="85" y="460.0" text-anchor="end" font-size="13" fill="#374151">93.0%</text>
+<line x1="95" y1="391.7" x2="860" y2="391.7" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="85" y="396.7" text-anchor="end" font-size="13" fill="#374151">94.5%</text>
+<line x1="95" y1="328.3" x2="860" y2="328.3" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="85" y="333.3" text-anchor="end" font-size="13" fill="#374151">96.0%</text>
+<line x1="95" y1="265.0" x2="860" y2="265.0" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="85" y="270.0" text-anchor="end" font-size="13" fill="#374151">97.5%</text>
+<line x1="95" y1="201.7" x2="860" y2="201.7" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="85" y="206.7" text-anchor="end" font-size="13" fill="#374151">99.0%</text>
+<line x1="95" y1="138.3" x2="860" y2="138.3" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="85" y="143.3" text-anchor="end" font-size="13" fill="#374151">100.5%</text>
+<line x1="95" y1="75.0" x2="860" y2="75.0" stroke="#e5e7eb" stroke-dasharray="4,4"/>
+<text x="85" y="80.0" text-anchor="end" font-size="13" fill="#374151">102.0%</text>
+<line x1="95.0" y1="455" x2="95.0" y2="461" stroke="#374151"/>
+<text x="95.0" y="479" text-anchor="middle" font-size="13" fill="#374151">6</text>
+<line x1="204.3" y1="455" x2="204.3" y2="461" stroke="#374151"/>
+<text x="204.3" y="479" text-anchor="middle" font-size="13" fill="#374151">8</text>
+<line x1="313.6" y1="455" x2="313.6" y2="461" stroke="#374151"/>
+<text x="313.6" y="479" text-anchor="middle" font-size="13" fill="#374151">10</text>
+<line x1="422.9" y1="455" x2="422.9" y2="461" stroke="#374151"/>
+<text x="422.9" y="479" text-anchor="middle" font-size="13" fill="#374151">12</text>
+<line x1="532.1" y1="455" x2="532.1" y2="461" stroke="#374151"/>
+<text x="532.1" y="479" text-anchor="middle" font-size="13" fill="#374151">14</text>
+<line x1="641.4" y1="455" x2="641.4" y2="461" stroke="#374151"/>
+<text x="641.4" y="479" text-anchor="middle" font-size="13" fill="#374151">16</text>
+<line x1="750.7" y1="455" x2="750.7" y2="461" stroke="#374151"/>
+<text x="750.7" y="479" text-anchor="middle" font-size="13" fill="#374151">18</text>
+<line x1="860.0" y1="455" x2="860.0" y2="461" stroke="#374151"/>
+<text x="860.0" y="479" text-anchor="middle" font-size="13" fill="#374151">20</text>
+<line x1="95" y1="75" x2="95" y2="455" stroke="#111827" stroke-width="1.5"/>
+<line x1="95" y1="455" x2="860" y2="455" stroke="#111827" stroke-width="1.5"/>
+<polygon points="95.0,159.4 204.3,159.4 313.6,159.4 422.9,159.4 532.1,159.4 641.4,159.4 750.7,159.4 860.0,159.4 860.0,184.1 750.7,189.2 641.4,216.1 532.1,172.8 422.9,177.5 313.6,212.8 204.3,167.5 95.0,159.4" fill="#7570b3" fill-opacity="0.16" stroke="none"/>
+<polyline fill="none" stroke="#1b9e77" stroke-width="3" points="95.0,159.4 204.3,159.4 313.6,159.4 422.9,159.4 532.1,159.4 641.4,159.4 750.7,159.4 860.0,159.4"/>
+<polyline fill="none" stroke="#7570b3" stroke-width="3" points="95.0,159.4 204.3,161.1 313.6,180.8 422.9,163.0 532.1,167.5 641.4,186.1 750.7,169.5 860.0,164.9"/>
+<polyline fill="none" stroke="#7570b3" stroke-width="2" stroke-dasharray="6,4" points="95.0,159.4 204.3,159.4 313.6,159.4 422.9,159.4 532.1,159.4 641.4,159.4 750.7,159.4 860.0,159.4"/>
+<polygon points="95.0,153.4 89.5,163.9 100.5,163.9" fill="#1b9e77"/>
+<polygon points="204.3,153.4 198.8,163.9 209.8,163.9" fill="#1b9e77"/>
+<polygon points="313.6,153.4 308.1,163.9 319.1,163.9" fill="#1b9e77"/>
+<polygon points="422.9,153.4 417.4,163.9 428.4,163.9" fill="#1b9e77"/>
+<polygon points="532.1,153.4 526.6,163.9 537.6,163.9" fill="#1b9e77"/>
+<polygon points="641.4,153.4 635.9,163.9 646.9,163.9" fill="#1b9e77"/>
+<polygon points="750.7,153.4 745.2,163.9 756.2,163.9" fill="#1b9e77"/>
+<polygon points="860.0,153.4 854.5,163.9 865.5,163.9" fill="#1b9e77"/>
+<rect x="90.5" y="154.9" width="9" height="9" fill="#7570b3"/>
+<rect x="199.8" y="156.6" width="9" height="9" fill="#7570b3"/>
+<rect x="309.1" y="176.3" width="9" height="9" fill="#7570b3"/>
+<rect x="418.4" y="158.5" width="9" height="9" fill="#7570b3"/>
+<rect x="527.6" y="163.0" width="9" height="9" fill="#7570b3"/>
+<rect x="636.9" y="181.6" width="9" height="9" fill="#7570b3"/>
+<rect x="746.2" y="165.0" width="9" height="9" fill="#7570b3"/>
+<rect x="855.5" y="160.4" width="9" height="9" fill="#7570b3"/>
+<rect x="113" y="337" width="375" height="106" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+<line x1="125" y1="357" x2="149" y2="357" stroke="#1b9e77" stroke-width="3"/>
+<text x="158" y="361" font-size="13" fill="#111827">Brute Force &amp; DP (100.0% Optimal)</text>
+<line x1="125" y1="380" x2="149" y2="380" stroke="#7570b3" stroke-width="3"/>
+<text x="158" y="384" font-size="13" fill="#111827">GA Mean of 5 Seeds (Mean across trials)</text>
+<line x1="125" y1="403" x2="149" y2="403" stroke="#7570b3" stroke-width="2.5" stroke-dasharray="6,4"/>
+<text x="158" y="407" font-size="13" fill="#111827">GA Best of 5 Seeds (Mean across trials)</text>
+<rect x="125" y="420" width="24" height="12" fill="#7570b3" fill-opacity="0.25"/>
+<text x="158" y="430" font-size="13" fill="#111827">GA Worst-Best Seed Range</text>
+</svg>
