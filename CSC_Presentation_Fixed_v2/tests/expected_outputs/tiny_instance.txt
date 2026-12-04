@@ -1,0 +1,4 @@
+Best subset: {0, 2, 3}   (Sword + Ring + Boots)
+Total weight: 9          (<= 10 OK)
+Total skill points: 0    (<= 0  OK)
+Combat power: 45

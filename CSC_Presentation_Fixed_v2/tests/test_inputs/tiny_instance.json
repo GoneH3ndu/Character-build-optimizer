@@ -1,0 +1,12 @@
+{
+  "description": "4 items, no skills. W=10, S=0. Optimal is {0,3} with power 30.",
+  "items": [
+    {"name": "Sword",  "strength": 10, "defense": 0,  "speed": 5,  "weight": 4, "skill_cost": 0, "is_skill": false},
+    {"name": "Shield", "strength": 0,  "defense": 12, "speed": 0,  "weight": 6, "skill_cost": 0, "is_skill": false},
+    {"name": "Ring",   "strength": 5,  "defense": 5,  "speed": 5,  "weight": 3, "skill_cost": 0, "is_skill": false},
+    {"name": "Boots",  "strength": 0,  "defense": 0,  "speed": 15, "weight": 2, "skill_cost": 0, "is_skill": false}
+  ],
+  "max_weight": 10,
+  "max_skill_points": 0,
+  "a": 1.0, "b": 1.0, "c": 1.0
+}
